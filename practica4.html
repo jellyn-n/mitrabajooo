@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>olaguepag4</title>
+    <link rel="stylesheet"href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+  </head>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <a class="navbar-brand" href="index.html">INICIO</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" datatarget="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" ariaexpanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+      <li class="nav-item active">
+      <a class="nav-link" href="pedidos.html">PEDIDOS<span class="sronly"></span></a>
+      </li>
+      <li class="nav-item">
+          <a class="nav-link" href="olaguepag2.html">MATERIALES<span class="sronly"></span></a>
+      </li>
+      <li class="nav-item">
+          <a class="nav-link" href="olaguepag3.html">OBRAS DE ARTE<span class="sronly"></span></a>
+      </li>
+      <li class="nav-item">
+          <a class="nav-link" href="olaguepag4.html">PEDIDOS<span class="sronly"></span></a>
+      </li>
+      <li class="nav-item">
+          <a class="nav-link" href="practica4.html">BIOGRAFIA<span class="sronly"></span></a>
+      </li>
+      <li class="nav-item">
+          <a class="nav-link" href="olaguepag5.html">EXTRAS<span class="sronly"></span></a>
+      </li>
+      </ul>
+      <form class="form-inline my-2 my-lg-0" onsubmit="return redirigir(event)">
+    <input 
+      id="busqueda"
+      class="form-control mr-sm-2" 
+      type="search" 
+      placeholder="Buscar"
+      required
+    >
+  
+    <button class="btn btn-outline-success my-2 my-sm-0" type="submit">
+      BUSCAR
+    </button>
+  </form>
+  
+     
+          </div>
+        </nav>
+<head>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+    integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+  <meta charser="utf-8">
+  <title> PRESENTACIÓN</title>
+  <link rel="stylesheet" href="css/estiloa.css">
+</head>
+
+<script>
+  function redirigir(e) {
+    e.preventDefault();
+
+    let valor = document.getElementById("busqueda").value.toLowerCase();
+
+    if (valor.includes("inicio")) {
+      window.location.href = "index.html";
+    } else if (valor.includes("articulo")) {
+      window.location.href = "velazquezpag1.html";
+    } else if (valor.includes("promociones")) {
+      window.location.href = "velazquezpag2.html";
+    } else if (valor.includes("tutoriales")) {
+      window.location.href = "velazquezpag3.html";
+    } else if (valor.includes("reseñas") || valor.includes("resenas")) {
+      window.location.href = "velazquezpag4.html";
+    } else if (valor.includes("pedidos")) {
+      window.location.href = "velazquezpag5.html";
+    } else if (valor.includes("presentación")) {
+      window.location.href = "velazquezpag0.html";
+      alert("No se encontró la búsqueda");
+    }
+  }
+</script>
+</div>
+</nav>
+<div class="contenedor">
+  <header>
+
+  </header>
+
+  <main>
+    <div class="perfil">
+      <img src="imagenes/bs.jpeg" alt="">
+    </div>
+    <div class="texto">
+      <h2> nombre de negocio</h2>
+
+      <p>🎨 Bienvenidos a mi página de arte ✨
+        Un espacio lleno de creatividad, colores e inspiración. Aquí encontrarás dibujos, pinturas y materiales
+        artísticos que muestran la magia del arte en cada detalle. 🖌️🌈</p>
+  </main>
+
+  <style>
+    .contenedor-botones {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .boton {
+      padding: 12px 20px;
+      background-color: rgba(255, 72, 0, 0.605);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .boton:hover {
+      background-color: rgb(100, 83, 0);
+    }
+  </style>
+  </head>
+
+  <body>
+
+    <div class="contenedor-botones">
+      <a href="index.html" class="boton">INICIO</a>
+      <a href="pagina1" class="boton"></a>
+      <a href="pagina2" class="boton"></a>
+      <a href="pagina3" class="boton"></a>
+      <a href="pagina4" class="boton"></a>
+      <a href="pagina5l" class="boton"></a>
+    </div>
+
+    <style>
+      .contenedor-cajas {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        max-width: 1100px;
+        margin: 20px auto;
+        gap: 20px;
+      }
+
+      .caja {
+        width: 180px;
+        height: 300px;
+        background-color: lightblue;
+        text-align: center;
+        border: 2px solid black;
+        padding: 10px;
+        box-sizing: border-box;
+      }
+    </style>
+    </head>
+
+    <body>
+
+      <div class="contenedor-cajas">
+
+        <div class="caja">
+          <h3>Caballete</h3>
+          <td width=50%><img src="imagenes/1.JPG" WIDTH="80%"></td>
+          <p>Soporte de madera para colocar cuadros.</p>
+        </div>
+
+        <div class="caja">
+          <h3>Pinceles</h3>
+          <td width=50%><img src="imagenes/2.JPG" WIDTH="80%"></td>
+          <p>Herramientas para pintar con diferentes estilos y detalles.</p>
+        </div>
+
+        <div class="caja">
+          <h3>Acuarelas</h3>
+          <td width=50%><img src="imagenes/3.JPG" WIDTH="80%"></td>
+          <p>Pinturas suaves que se mezclan con agua.</p>
+        </div>
+
+        <div class="caja">
+          <h3>Cuaderno de dibujo</h3>
+          <td width=50%><img src="imagenes/4.JPG" WIDTH="70%"></td>
+          <p>Libreta especial para bocetos y arte.</p>
+        </div>
+
+        <div class="caja">
+          <h3>Pasteles secos</h3>
+          <td width=50%><img src="imagenes/5.JPG" WIDTH="60%"></td>
+          <p>Barras de color para dibujos artisticos y difuminados.</p>
+        </div>
+
+        <div class="caja">
+          <h3>Lápices de colores</h3>
+          <td width=50%><img src="imagenes/6.JPG" WIDTH="70%"></td>
+          <p>Colores ideales para ilustraciones </p>
+        </div>
+
+        <div class="caja">
+          <h3>Pintura al óleo</h3>
+          <td width=50%><img src="imagenes/7.JPG" height="50%" WIDTH="60%"></td>
+          <p>Pintura de colores intensos y acabado profesional.</p>
+        </div>
+
+        <div class="caja">
+          <h3>Carboncillos</h3>
+          <td width=50%><img src="imagenes/8.JPG" WIDTH="80%"></td>
+          <p>Base para combinar colores de pintura.</p>
+
+        </div>
+
+        <div class="caja">
+          <h3>Plumas fineliner</h3>
+          <td width=50%><img src="imagenes/10.JPG" WIDTH="70%"></td>
+          <p>Material para hacer sombras y dibujos realistas.</p>
+        </div>
+
+        <div class="caja">
+          <h3>Flanecitos</h3>
+          <td width=50%><img src="imagenes/11.JPG" WIDTH="80%"></td>
+          <p>Plumones de punta fina para detalles y delineados.</p>
+        </div>
+
+      </div>
+
+
+      <footer>
+        <p>Practica hecha por nosotras</p>
+
+      </footer>
+</div>
+</body>
+
+</html>
